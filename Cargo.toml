@@ -1,0 +1,5 @@
+[package]
+name = "rust-tokio-async"
+version = "0.1.0"
+edition = "2021"
+description = "Professional Rust project: rust-tokio-async"
